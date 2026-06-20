@@ -1,0 +1,4 @@
+{
+  "*.{js,json,md,yml,yaml}": "prettier --write",
+  "*.py": "python3 -m black"
+}
